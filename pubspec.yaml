@@ -1,0 +1,33 @@
+name: weatherapp
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Default Icons
+  cupertino_icons: ^1.0.8
+
+  # Weather App Dependencies
+  http: ^1.2.1               # For API requests
+  shared_preferences: ^2.2.2 # Store last searched city
+  intl: ^0.19.0              # For formatting dates
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Add assets here later if needed
+  # assets:
+  #   - assets/
